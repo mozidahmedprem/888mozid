@@ -305,11 +305,11 @@ http://172.16.29.2:8090/hls/ZeeTVHD.m3u8
 #EXTINF:-1 tvg-logo="https://fcnchbd.xyz/iptv/logo/inhsg.png" group-title="HINDI MOVIE 🎥", STAR GOLD 💦 MOZID AHMED 💦
 http://198.195.239.50:8095/StarGold/index.m3u8
 #EXTINF:-1 tvg-logo="https://fcnchbd.xyz/iptv/logo/inhsm.png" group-title="HINDI MOVIE 🎥", SONY MAX 💦 MOZID AHMED 💦
-https://stream.ottplus.bd/live/max_hd_abr/live/max_hd_720/chunks.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
 #EXTINF:-1 tvg-logo="https://fcnchbd.xyz/iptv/logo/inhsm.png" group-title="HINDI MOVIE 🎥", SONY MAX HD 💦 MOZID AHMED 💦
 http://172.19.17.139:8090/hls/sonymaxhd.m3u8
 #EXTINF:-1 tvg-logo="Logo Link" group-title="HINDI MOVIE 🎥", ZEE CINEMA 💦 MOZID AHMED 💦
-https://d1g8wgjurz8via.cloudfront.net/bpk-tv/NGCHD/default/NGCHD.m3u8
+https://j6nfugukcl.gpcdn.net/tile_5/1080p.m3u8
 #EXTINF:-1 tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_HD.png" group-title="HINDI MOVIE", STAR GOLD 2 HD 💦 MOZID AHMED 💦
 http://103.229.254.25:7001/play/a0d0/index.m3u8
 #EXTINF:-1 tvg-logo="https://fcnchbd.xyz/iptv/logo/inhsgs.png" group-title="HINDI MOVIE 🎥", STAR GOLD SELECT 💦 MOZID AHMED 💦
@@ -325,7 +325,7 @@ http://66.102.126.10:8000/play/a021/index.m3u8
 #EXTINF:-1 tvg-logo="Logo Link" group-title="Grope Name", STAR MOVIES SEL HD 💦 MOZID AHMED 💦
 http://103.229.254.25:7001/play/a02v/index.m3u8
 #EXTINF:-1 tvg-logo="http://tvassets.roarzone.info/images/41.png" group-title="ENGLISH MOVIE", SONY PIX 💦 MOZID AHMED 💦
-https://stream.ottplus.bd/live/pix_hd_abr/live/sony_pix_hd_720/chunks.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
 #EXTINF:-1 tvg-logo="Logo Link" group-title="ENGLISH MOVIE 🎥", HBO HD 💦 MOZID AHMED 💦
 http://103.213.31.111/HBOHD/index.m3u8
 #EXTINF:-1 tvg-logo="Logo Link" group-title="HINDI MOVIE 🎥", MOVIES NOW 💦 MOZID AHMED 💦
@@ -339,7 +339,7 @@ https://padmaonline.duckdns.org:8088/SonyMaxHD/tracks-v1a1/mono.m3u8
 http://172.19.17.139:8090/hls/SonyHD.m3u8
 
 #EXTINF:-1 tvg-logo="Logo Link" group-title="MUSIC 🎵", SANGEET BHOJPURI 🎶 MOZID AHMED 🎶
-https://cdn-4.pishow.tv/live/1293/master.m3u8
+https://cdn.pishow.tv/ott/live/1293/1293_1.m3u8
 #EXTINF:-1 tvg-logo="Logo Link" group-title="MUSIC 🎵", SANGEET MARATI 🎶 MOZID AHMED 🎶
 https://cdn-3.pishow.tv/live/1229/master.m3u8
 #EXTINF:-1 tvg-logo="https://myco.io/_next/image?url=https%3A%2F%2Fassets.myco.io%2Fpublic%2Fcompressed%2Fthumbnails%2F20250804%2Fmycolive-5jpg-1754315196301.webp&w=3840&q=30" group-title="MUSIC 🎵", 8XM MUSIC 🎶 MOZID AHMED 🎶

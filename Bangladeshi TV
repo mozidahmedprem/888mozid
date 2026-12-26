@@ -368,7 +368,7 @@ http://103.175.73.12:8080/live/157/157_0.m3u8
 http://103.175.73.12:8080/live/354/354_0.m3u8
 #EXTINF:-1 tvg-logo="Logo Link" group-title="MUSIC 🎵", E MUSIC 🎶 MOZID AHMED 🎶
 http://103.175.73.12:8080/live/159/159_0.m3u8
-#EXTINF:-1 tvg-logo="Logo Link" group-title="MUSIC 🎵", EPIC MUSIC 🎶 MOZID AHMED 🎶
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/3mLPrjzJ/Epic-Music.png" group-title="MUSIC 🎵", EPIC MUSIC 🎶 MOZID AHMED 🎶
 http://103.175.73.12:8080/live/469/469_0.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e7/HITS-RADIO-2024.svg" group-title="MUSIC 🎵", HINDI BITS HD 🎶 MOZID AHMED 🎶
 http://146.59.253.52:8080/hindihitshd/index.m3u8

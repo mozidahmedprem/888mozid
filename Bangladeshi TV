@@ -230,7 +230,7 @@ https://server.zillarbarta.com/zbmusic/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/vxB3x5Dk/Duronto-TV.png" group-title="Grope Name", DURONTO TV 🥳 MOZID AHMED 🥳
 https://tvsen4.aynaott.com/durontotv/index.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e1/Khushboo_Bangla_logo_2017.png" group-title="Grope Name", KHUSHBOO TV 📡 MOZID AHMED ✔️
-https://cdn-4.pishow.tv/live/1473/master.m3u8
+http://103.175.73.12:8080/live/375/375_0.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/tMSJBJHB/IMG-20250703-214307-751.jpg" group-title="Grope Name", GOPAL BHAR  🥳 MOZID AHMED 🥳
 https://cloudfrontnet.vercel.app/tplay/playout/209611/master.m3u8
 #EXTINF:-1 tvg-logo="Logo Link" group-title="KIDS CHANNEL", KIDS BANGLA 🥳 MOZID AHMED 🥳

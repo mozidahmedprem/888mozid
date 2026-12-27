@@ -288,9 +288,7 @@ http://103.229.254.25:7001/play/a0a1/index.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/jhmovie/images/7/7b/Goldmines_logo.png" group-title="HINDI MOVIE 🎥", GOLDMINES 💦 MOZID AHMED 💦
 http://mag.king-4k.cc:80/live/C1645263A1D245C/1sFTVBSVCP/1441441.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/50/Goldmines_old_logo.jpg" group-title="HINDI MOVIE 🎥", GOLDMINES MOVIES 💦 MOZID AHMED 💦
-https://cdn-2.pishow.tv/live/1461/master.m3u8
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/50/Goldmines_old_logo.jpg" group-title="HINDI MOVIE 🎥", GOLDMINES MOVIES 2 💦 MOZID AHMED 💦
-https://cdn-2.pishow.tv/live/1460/master.m3u8
+http://103.175.73.12:8080/live/53/53_0.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/c1/Filamchi-Bhojpuri_Tagline.jpg" group-title="HINDI MOVIE 🎥", FILAMCHI BHOJPURI 💦 MOZID AHMED 💦
 https://epiconvh.akamaized.net/live/filamchi/master.m3u8
 #EXTINF:-1 tvg-logo="Logo Link" group-title="HINDI MOVIE 🎥", MTV HD 💦 MOZID AHMED 💦

@@ -269,7 +269,7 @@ https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8
 #EXTINF:-1 tvg-logo="Logo Link" group-title="HINDI MOVIE 🎥", B4U BHOJPURI 💦 MOZID AHMED 💦
 http://103.175.73.12:8080/live/174/174_0.m3u8
 #EXTINF:-1 tvg-logo="Logo Link" group-title="HINDI MOVIE 🎥", B4U MOVIE 💦 MOZID AHMED 💦
-https://cdnb4u.wiseplayout.com/B4U_Movies/master.m3u8
+http://103.175.73.12:8080/live/43/43_0.m3u8
 #EXTINF:-1 tvg-logo="Logo Link" group-title="HINDI MOVIE 🎥", B4U KADAK 💦 MOZID AHMED 
 https://mumt02.tangotv.in/B4UKADAK/index.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/49/Bollywood_HD_2014_alt.svg" group-title="HINDI MOVIE 🎥", BOLLYWOOD MOVIE 💦 MOZID AHMED 💦
@@ -347,9 +347,9 @@ https://cdn-3.pishow.tv/live/1229/master.m3u8
 #EXTINF:-1 tvg-logo="https://myco.io/_next/image?url=https%3A%2F%2Fassets.myco.io%2Fpublic%2Fcompressed%2Fthumbnails%2F20250804%2Fmycolive-5jpg-1754315196301.webp&w=3840&q=30" group-title="MUSIC 🎵", 8XM MUSIC 🎶 MOZID AHMED 🎶
 https://ml-pull-dvc-myco.io:2096/8XM_MUSIC/index.m3u8
 #EXTINF:-1 tvg-logo="https://s4.gifyu.com/images/image86b5f8b135364512.png" group-title="MUSIC 🎵", 9XM MUSIC 🎶 MOZID AHMED 🎶
-https://d282a7rzpbl0nj.cloudfront.net/9XM/master.m3u8
+http://103.175.73.12:8080/live/155/155_0.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/21/9x_Jalwa.png" group-title="MUSIC 🎵", 9X JALWA 🎶 MOZID AHMED 🎶
-https://d282a7rzpbl0nj.cloudfront.net/9xJalwa/master.m3u8
+http://103.175.73.12:8080/live/161/master.m3u8
 #EXTINF:-1 tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/18845391659x_JHAKAAS__mob___384x512.webp" group-title="MUSIC 🎵", 9X JHAKAAS 🎶 MOZID AHMED 🎶
 https://cdn-3.pishow.tv/live/6/master.m3u8
 #EXTINF:-1 tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/14041644189x_Tashan__mob___384x512.webp" group-title="MUSIC 🎵", 9X TASHAN 🎶 MOZID AHMED 🎶

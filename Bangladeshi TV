@@ -353,7 +353,7 @@ http://103.175.73.12:8080/live/161/master.m3u8
 #EXTINF:-1 tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/18845391659x_JHAKAAS__mob___384x512.webp" group-title="MUSIC 🎵", 9X JHAKAAS 🎶 MOZID AHMED 🎶
 https://cdn-3.pishow.tv/live/6/master.m3u8
 #EXTINF:-1 tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/14041644189x_Tashan__mob___384x512.webp" group-title="MUSIC 🎵", 9X TASHAN 🎶 MOZID AHMED 🎶
-https://cdn-2.pishow.tv/live/1613/master.m3u8
+https://wiselp.wiseplayout.com/9X_Tashan/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.pinimg.com/originals/45/7e/3a/457e3aaf075e58defea4d9455fd79004.jpg" group-title="MUSIC 🎵", ZOOM 🎶 MOZID AHMED 🎶
 https://d14c63magvk61v.cloudfront.net/strm/channels/zoom/master.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/b8/Zoom_2018_logo.jpg" group-title="MUSIC 🎵", ZOOM MUSIC 🎶 MOZID AHMED 🎶
